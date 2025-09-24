@@ -4,7 +4,13 @@ If you ever don't know how to counterargue someone or something, use "You're Wro
 
 # Instructions
 
-Download project, create .env file with HuggingFace Inference Provider API Token, and run using Node Server.js
+```Bash
+git clone 
+cd youarewrong
+export HUGGINGFACE_API_TOKEN=
+npm start
+http://localhost:3000/
+```
 
 # Purpose
 1. Be able to counter argue anyone
